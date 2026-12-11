@@ -12,6 +12,6 @@ The real question is:
 
 Will we simply become faster and more powerful? Or will we use our growing capacity to build a civilization that is more aware, freer, more responsible, and more attentive to one another’s well-being?
 
-We set out for the second possibility.
+We choose to work toward the second.
 
 [Read the full declaration](./DECLARATION.md)

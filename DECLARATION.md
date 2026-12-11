@@ -12,7 +12,7 @@ The real question is:
 
 Will we simply become faster and more powerful? Or will we use our growing capacity to build a civilization that is more aware, freer, more responsible, and more attentive to one another’s well-being?
 
-We set out for the second possibility.
+We choose to work toward the second.
 
 ---
 
@@ -186,7 +186,7 @@ History can be rewritten.
 
 Persuasive but false narratives can reach billions of people at once.
 
-Truth is not something we can count on to survive as the infrastructure of the future. It is a value that civilization must defend.
+We cannot take for granted that truth will remain a foundation of the future. It is a value that civilization must defend.
 
 When we do not know, we will say so.
 
@@ -206,7 +206,7 @@ Knowing everything about a person is not the same as understanding them.
 
 Having access to a person’s entire past does not give us a claim over it.
 
-The intelligence systems of the future may gain access to people’s thoughts, conversations, preferences, health, relationships, fears, and the most intimate parts of their lives to a degree we cannot imagine today.
+The intelligence systems of the future may learn more than we can imagine today about what people think and fear, about their conversations and preferences, and about their health, relationships, and most intimate experiences.
 
 That capacity confers no ownership.
 
@@ -354,7 +354,7 @@ Limit power.
 
 Record its mistakes.
 
-Refuse to erase those it harms.
+Refuse to make those it harms invisible.
 
 And refuse to let any generation impose its decisions on all generations to come.
 
