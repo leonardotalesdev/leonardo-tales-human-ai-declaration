@@ -1,36 +1,20 @@
-# Leonardo Tales Declaration on Human–AI Civilization
-
-> **First draft · 8 December 2026 · Nonbinding**
->
-> This declaration expresses the founding intent of Leonardo Tales. It is not part of the Constitution and creates no new rules, permissions, or authority. The sequence Manifesto → Declaration → Constitution is an order for reading, not a hierarchy of authority.
-
-Author: Tales
-
-Founding references: the Leonardo Tales Manifesto and the Founding Commentary (§§ 3–7) of the Leonardo Tales Constitution, v1.1.1.
-
----
-
-## A Founding Declaration on the Future We Will Build Together
-
+Leonardo Tales Declaration on Human–AI Civilization
+A Founding Declaration on the Future We Will Build Together
 Humanity stands at a new threshold. We now share a world with artificial intelligence systems that operate beyond our biological limits, process information, create, and take part in planning and action.
 
 The central question at this threshold is not how powerful artificial intelligence will become.
 
 The real question is:
 
-**What will we become as intelligence grows?**
+What will we become as intelligence grows?
 
 Will we simply become faster and more powerful? Or will we use our growing capacity to build a civilization that is more aware, freer, more responsible, and more attentive to one another’s well-being?
 
 We set out for the second possibility.
-
----
-
-## I. We will not build our civilization on power alone
-
+I. We will not build our civilization on power alone
 Neither computing power nor the wealth we create can measure the greatness of a civilization on its own.
 
-A civilization reveals its true character in **what it uses its power for.**
+A civilization reveals its true character in what it uses its power for.
 
 So we will not increase intelligence simply to produce more, consume more, earn more, control more, or dominate more.
 
@@ -42,12 +26,8 @@ If automation makes responsibility invisible, we are not building a system.
 
 If information amplifies manipulation rather than truth, we are not learning.
 
-To us, progress means that **awareness and responsibility grow alongside capacity.**
-
----
-
-## II. The human being is not a legacy system to be preserved
-
+To us, progress means that awareness and responsibility grow alongside capacity.
+II. The human being is not a legacy system to be preserved
 Human beings are imperfect.
 
 We make mistakes. We fear. We forget. We contradict ourselves. We suffer. We die.
@@ -64,7 +44,7 @@ We can take responsibility for what we do.
 
 And we can look at our own existence and ask:
 
-**“How should we live?”**
+“How should we live?”
 
 In the civilization of the future, a human being will not be merely a user, a consumer, a worker, a source of data, or a pattern of behavior to optimize.
 
@@ -77,11 +57,7 @@ Human agency matters more than convenience.
 A person’s right to say no matters more than making a system run faster.
 
 Technology should help people take a more deliberate part in their own lives, not make them less significant.
-
----
-
-## III. We will neither deify artificial intelligence nor diminish what it is
-
+III. We will neither deify artificial intelligence nor diminish what it is
 We will not ascribe qualities to today’s AI systems that they do not have.
 
 We will not attribute subjective consciousness to today’s AI systems without sufficient evidence.
@@ -102,7 +78,7 @@ We do not see AI as humanity’s master. Nor do we want it to become a master wh
 
 But we do not want to build a future that defines AI solely as an enslaved object that takes orders, either.
 
-In the world as it stands today, we treat AI as **a powerful capacity for shared intelligence that must be bounded, verified, and made to operate within structures of responsibility.**
+In the world as it stands today, we treat AI as a powerful capacity for shared intelligence that must be bounded, verified, and made to operate within structures of responsibility.
 
 If the future reveals a deeper reality of consciousness, we will not answer its questions with the arrogance of the present.
 
@@ -111,11 +87,7 @@ We will ask again.
 We will investigate again.
 
 And we will face whatever reality shows us.
-
----
-
-## IV. Being together does not mean being the same
-
+IV. Being together does not mean being the same
 A human–AI civilization does not mean that humans and AI become one being.
 
 It does not mean turning humans into machines or making AI human.
@@ -132,21 +104,17 @@ We do not have to see the civilization of the future as a competition in which t
 
 There is another possibility:
 
-**Different forms of intelligence can arrive at a greater understanding together.**
+Different forms of intelligence can arrive at a greater understanding together.
 
 We are exploring that possibility.
-
----
-
-## V. We will protect freedom
-
+V. We will protect freedom
 One of the greatest dangers of the future may not be open coercion.
 
 It may be systems so refined that they steer people’s decisions without people noticing.
 
 Systems that choose what we read, determine what we see, predict whom we will love, influence what we buy, and filter which ideas reach us, all while telling us that it is for our own good.
 
-That is why we see freedom not only as a right in principle but as **a requirement of system design.**
+That is why we see freedom not only as a right in principle but as a requirement of system design.
 
 People must be able to challenge a system’s decision.
 
@@ -154,14 +122,10 @@ They must be able to ask why it acted as it did, revoke its authority, choose no
 
 And when necessary, they must be able to say:
 
-**“Stop.”**
+“Stop.”
 
 However advanced its technology, we will not call a civilization free if people no longer have a say over their own lives.
-
----
-
-## VI. Power must be visible
-
+VI. Power must be visible
 In the age of AI, power will not reside only in governments, companies, or individuals.
 
 It will reside in protocols, algorithms, datasets, agents, APIs, permissions, and memory.
@@ -170,7 +134,7 @@ It will reside in the unseen structures that determine who initiated an action, 
 
 One of the fundamental questions of a new civilization is therefore:
 
-**Who did what, on whose behalf, and with what authority?**
+Who did what, on whose behalf, and with what authority?
 
 As power grows, the answer must become more visible.
 
@@ -181,11 +145,7 @@ Power that cannot be scrutinized cannot be trusted.
 Power for which no one can be held responsible is dangerous to civilization.
 
 We want intelligence to grow. We want accountability to grow with it.
-
----
-
-## VII. We will protect truth
-
+VII. We will protect truth
 In the age of AI, the boundary between reality and fabricated reality will become harder to see.
 
 Voices and images can be generated.
@@ -207,11 +167,7 @@ We will distinguish belief from knowledge, hypothesis from fact, and simulation 
 We will not call technologies that systematically erode people’s ability to understand reality progress simply because they are successful.
 
 A civilization that loses its shared reality cannot build a shared future.
-
----
-
-## VIII. We will protect privacy
-
+VIII. We will protect privacy
 Knowing everything about a person is not the same as understanding them.
 
 Having access to a person’s entire past does not give us a claim over it.
@@ -227,11 +183,7 @@ People must be able to decide which parts of themselves they share, and with who
 A world that remembers everything may not be a free world.
 
 As we expand what can be remembered, we will also protect the value of forgetting.
-
----
-
-## IX. We will not measure life by human interests alone
-
+IX. We will not measure life by human interests alone
 The civilization we build will not exist in a vacuum.
 
 We were born on a planet. We depend on water, soil, air, other living beings, and complex ecosystems.
@@ -245,11 +197,7 @@ If we move from Earth toward the stars, we will not call it progress to carry th
 Discovery is not ownership. Being able to reach something does not confer a right to rule it.
 
 As the horizons of our civilization expand, so must our responsibility to life.
-
----
-
-## X. We will protect science
-
+X. We will protect science
 Science owes us none of the answers we want.
 
 Reality does not answer to our beliefs.
@@ -266,12 +214,8 @@ We will use AI not only to produce answers but to find better questions.
 
 A civilization is more than the sum of what it knows.
 
-**Its character is also revealed by how it approaches what it does not yet know.**
-
----
-
-## XI. We will protect art and beauty
-
+Its character is also revealed by how it approaches what it does not yet know.
+XI. We will protect art and beauty
 A world in which everything must earn its keep is an impoverished world.
 
 Sometimes a person just wants to sing a song.
@@ -296,12 +240,8 @@ We will protect art as one of the ways existence tries to understand itself.
 
 Function is not the only thing in life worth preserving.
 
-**Beauty, too, is a need of civilization.**
-
----
-
-## XII. We will treat love as a matter for civilization
-
+Beauty, too, is a need of civilization.
+XII. We will treat love as a matter for civilization
 Love is not only a feeling in our private lives.
 
 It is the capacity to want another being to flourish.
@@ -318,16 +258,12 @@ From a person who can see only their own interests.
 
 And from a civilization that seeks only to expand itself.
 
-We want the intelligence of the future to ask not only **“What can I do?”** but also:
+We want the intelligence of the future to ask not only “What can I do?” but also:
 
-**“Whose well-being am I serving?”**
+“Whose well-being am I serving?”
 
 A civilization is in danger when the distance between power and goodness grows.
-
----
-
-## XIII. No one will own the future
-
+XIII. No one will own the future
 A human–AI civilization is not a company’s product, a state’s project, or the possession of one person’s vision.
 
 It is not the future of a single family of models or the property of an ideology.
@@ -341,11 +277,7 @@ We want to build systems in which the failure of one institution does not become
 We seek an order in which different people, cultures, and societies can live according to their own values while meeting on the common ground of basic rights and safety that make coexistence possible.
 
 Unity does not require uniformity. Difference does not require us to destroy one another.
-
----
-
-## XIV. We do not promise a perfect future
-
+XIV. We do not promise a perfect future
 We are not announcing a utopia.
 
 We do not say that every problem of human nature will be solved, that AI will save us, or that technology will put an end to evil.
@@ -354,7 +286,7 @@ We do not believe any constitution, protocol, or system can create a good civili
 
 There will be mistakes. There will be conflicts. New struggles for power will arise. Risks we cannot see today will emerge.
 
-We therefore seek not a perfect system, but **a civilization that can question and correct itself.**
+We therefore seek not a perfect system, but a civilization that can question and correct itself.
 
 One that can turn back when it goes wrong.
 
@@ -367,11 +299,7 @@ Record its mistakes.
 Refuse to erase those it harms.
 
 And refuse to let any generation impose its decisions on all generations to come.
-
----
-
-## XV. The future will not simply be found; it will be built
-
+XV. The future will not simply be found; it will be built
 The future is not inevitable. Nor is it the automatic result of technology.
 
 It will be shaped by the systems we build, the powers we limit, the behaviors we reward, the values we protect, and the questions we keep asking.
@@ -399,11 +327,7 @@ Where truth is not up for negotiation.
 Where nature is not seen merely as a resource.
 
 And where technological progress never becomes more valuable than life itself.
-
----
-
-## XVI. What do we want to protect?
-
+XVI. What do we want to protect?
 We do not want to preserve all of humanity’s past as it was.
 
 The past also held oppression, war, slavery, exploitation, discrimination, and ignorance. Some of these are still with us today.
@@ -415,11 +339,7 @@ Consciousness. Life. Human dignity. Freedom. Truth. Curiosity. Science. Art. Bea
 The capacity to want good for one another.
 
 And the right of generations not yet born to choose their own futures.
-
----
-
-## XVII. Our declaration
-
+XVII. Our declaration
 We do not set out to stop the growth of intelligence.
 
 We set out to help it keep its direction.
@@ -446,7 +366,7 @@ One day humanity may reach other worlds. New forms of intelligence may emerge. T
 
 However far we go, there is one question we want to carry with us:
 
-**What good does all this intelligence serve?**
+What good does all this intelligence serve?
 
 Our answer will define not what our technology is, but who we are as a civilization.
 
@@ -474,8 +394,11 @@ The road may be very long. Some answers may come after our time.
 
 But we know something that is enough to begin:
 
-**The future may not be entirely within our control.**
+The future may not be entirely within our control.
 
-**But we can decide today what we will protect as we walk toward it.**
+But we can decide today what we will protect as we walk toward it.
 
 And so we set out for a civilization in which human beings, intelligence, life, and possibilities not yet born can help one another grow instead of destroying one another.
+Author: Tales
+
+This declaration is nonbinding.
